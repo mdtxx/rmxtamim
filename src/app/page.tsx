@@ -196,7 +196,7 @@ export default function Home() {
 
               <div
                 aria-hidden
-                className="animate-float absolute -left-5 top-14 z-10 hidden items-center gap-2 rounded-2xl border border-white/10 bg-[#0b0e13]/90 px-3.5 py-2.5 shadow-xl shadow-black/40 backdrop-blur-md sm:flex"
+                className="animate-float absolute -top-4 right-6 z-10 hidden items-center gap-2 rounded-2xl border border-white/10 bg-[#0b0e13]/90 px-3.5 py-2.5 shadow-xl shadow-black/40 backdrop-blur-md sm:flex"
               >
                 <span className="grid h-6 w-6 place-items-center rounded-md bg-[#3178c6] text-[10px] font-bold text-white">
                   TS
@@ -206,7 +206,7 @@ export default function Home() {
 
               <div
                 aria-hidden
-                className="animate-float-slow absolute -right-4 bottom-20 z-10 hidden items-center gap-2 rounded-2xl border border-white/10 bg-[#0b0e13]/90 px-3.5 py-2.5 shadow-xl shadow-black/40 backdrop-blur-md sm:flex"
+                className="animate-float-slow absolute -bottom-4 left-6 z-10 hidden items-center gap-2 rounded-2xl border border-white/10 bg-[#0b0e13]/90 px-3.5 py-2.5 shadow-xl shadow-black/40 backdrop-blur-md sm:flex"
               >
                 <span className="grid h-6 w-6 place-items-center rounded-md bg-[#00ed64] text-[10px] font-bold text-[#001e2b]">
                   M
